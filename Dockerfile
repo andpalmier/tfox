@@ -3,7 +3,7 @@
 #
 # GoReleaser lays the build context out as <os>/<arch>/tfox and buildx sets
 # TARGETPLATFORM to match, which is how one Dockerfile serves both platforms.
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates && \
     adduser -D -g '' appuser
 
